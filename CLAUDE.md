@@ -75,9 +75,9 @@ gets corrected, never the reverse.
 
 ## Workflow
 
-- `/think` — for non-obvious design work, use it before committing to an approach
-- `/debug` or the `debugger` agent — debugging and investigation, root cause before fix
-- `/gpt` — adversarial second opinion on important decisions
+- `/kickoff` — for non-obvious design work, use it before committing to an approach
+- `/fix-bug` or the `debugger` agent — debugging and investigation, root cause before fix
+- `/check` — adversarial second opinion on important decisions
 - `mimi-close` — end-of-session memory synchronization
 
 <!-- memory-layer:start -->
